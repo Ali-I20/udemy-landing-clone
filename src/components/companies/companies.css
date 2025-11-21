@@ -1,0 +1,17 @@
+#comp {
+    color: #595C73;
+    text-align: center;
+    margin-top: 80px;
+    padding-top: 60px;
+    background-color: #F6F7F9;
+    height: 200px;
+    font-size: 17px;
+}
+
+#compList {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-left: 30px;
+    padding-right: 30px;
+}

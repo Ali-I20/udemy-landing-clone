@@ -1,0 +1,120 @@
+.offerSection {
+    background-color: #C2E9EB;
+    height: 60px;
+    padding-top: 10px;
+    padding-right: 0px;
+}
+
+.offerText {
+    color: #34384A;
+} 
+
+.offerText b {
+    color: black;
+}
+
+.offerText p {
+    margin: 0px;
+}
+
+.offerSection img {
+    margin-bottom: 10px;
+    position: absolute;
+    right: 20px;
+}
+
+.navi {
+    box-shadow: 0 2px 8px rgba(0,0,0,0.16);
+    height: 70px;
+    padding: 20px;
+    display: flex;
+}
+
+.udemyLogo {
+    width: 100px;
+}
+
+.navi .search {
+    width: 400px;
+    height: 48px;
+    border-radius: 30px;
+    border-color: #9194AC;
+}
+
+.navi a {
+    color: #474859;
+    font-style: normal;
+    text-decoration: none;
+    font-size: 14px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.buttons {
+    gap: 3px;
+    padding-left: 6px;
+    margin-left: 0px;
+    margin-right: 10px;
+}
+
+.buttons button {
+    width: 85px;
+    height: 40px;
+    border-radius: 5px;
+    margin-right: 5px;
+    border-width: 1.5px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.buttons img {
+    border-style: solid;
+    border-radius: 5px;
+    border-width: 1.5px;
+    padding-left: 10px;
+    padding-right: 10px;
+    border-color: #6D28D2;
+}
+
+#login {
+    border-color: #6D28D2;
+    border-style: solid;
+    color:#6D28D2;
+    background-color: white;
+}
+
+#signup {
+    background-color: #6D28D2;
+    color: white;
+    border-style: none;
+}
+
+.navi a:hover {
+    border-radius: 5px;
+    background-color: #EDE5F9;
+    color:#6D28D2;
+}
+
+.navi img {
+    cursor: pointer;
+    padding: 10px;
+}
+
+.navi img:hover {
+    border-radius: 5px;
+    background-color: #EDE5F9;
+}
+
+#login:hover {
+    background-color: #EDE5F9;
+}
+
+#signup:hover {
+    background-color: #823bed;
+}
+
+.navi .search:hover {
+    background-color: #f3f3f3;
+}

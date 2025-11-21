@@ -1,0 +1,68 @@
+.skillsPage {
+    padding: 20px;
+    padding-top: 50px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    font-family: 'Inter', 'Roboto', sans-serif;
+}
+
+#stext {
+    width: 300px;
+}
+
+#stext h3 {
+    font-weight: 700;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+#stext p {
+    font-size: 16px;
+    color: #595C73;
+}
+
+#simages {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.skillImage {
+    position: relative;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.skillImage:hover {
+    transform: scale(1.05);
+}
+
+.im {
+    width: 300px;
+    height: 350px;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+.ncard {
+    position: absolute;
+    bottom: 5%;
+    width: 250px;
+    height: 80px;
+    left: 25px;
+    text-align: center;
+    padding-top: 20px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: box-shadow 0.2s;
+}
+
+.skillImage:hover .ncard {
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    background-color: #fff;
+}
