@@ -1,4 +1,3 @@
-import './App.css';
 import 'bootstrap/dist/css/bootstrap.min.css';
 import Navvbar from './components/navbar/navbar.js';
 import Offer from './components/offer/offer.js'
